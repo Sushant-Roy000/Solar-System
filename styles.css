@@ -1,0 +1,99 @@
+/* Reset some default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+/* Body & Overall Page */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to bottom, #0b0c10, #1f2833);
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: #080d29;
+    padding: 30px 20px;
+    text-align: center;
+    color: #eaeaea;
+}
+
+header h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 1.2em;
+}
+
+/* Planet Sections */
+main {
+    padding: 20px;
+}
+
+.planet {
+    background-color: rgba(255, 255, 255, 0.05);
+    margin: 20px 0;
+    padding: 15px 20px;
+    border-left: 5px solid #88a3a1;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+    
+}
+
+.planet:hover {
+    background-color: rgba(102, 252, 241, 0.2);
+}
+
+.planet h2 {
+    color: #59b5ae;
+    margin-bottom: 10px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #080d29;
+    color: #d7d8e0;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+.planet img{
+    border-radius: 20px;
+}
+
+.table-wrap {
+        overflow: auto;
+        border-radius: 10px;
+        border: 1px solid rgba(255, 255, 255, 0.04);
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        min-width: 700px;
+      }
+
+      th,
+      td {
+        padding: 12px 14px;
+        text-align: left;
+        border-bottom: 1px dashed rgba(255, 255, 255, 0.03);
+        color: #dff6ff;
+      }
+
+      th {
+        background: rgba(255, 255, 255, 0.03);
+        font-weight: 800;
+        color: #e7fbff;
+        position: sticky;
+        top: 0;
+      }
